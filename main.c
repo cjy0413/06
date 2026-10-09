@@ -1,29 +1,14 @@
 #include <stdio.h>
 
-// 1. 두 개의 정수를 더하는 함수[cite: 41]
-int sumTwo(int a, int b) {
-    return a + b;
-}
-
-// 2. 정수의 제곱을 계산하는 함수[cite: 41]
-int square(int n) {
-    return n * n;
-}
-
-// 3. 두 개의 정수 중에서 큰 수를 찾아주는 함수[cite: 41]
-int get_max(int x, int y) {
-    if (x > y) {
-        return x;
-    } else {
-        return y;
-    }
+// 계산 결과를 정수(int)로 돌려주는(return) 함수입니다[cite: 43].
+int square(int a) {
+    return (a * a);
 }
 
 int main(void) {
-    // 위에서 만든 함수들을 메인 공간에서 직접 불러와서(호출) 사용해 봅니다.
-    printf("3 + 5 = %d\n", sumTwo(3, 5));
-    printf("4의 제곱 = %d\n", square(4));
-    printf("10과 20 중 큰 수 = %d\n", get_max(10, 20));
+    int a = 2;
+    a = square(a); // 함수가 돌려준 결과값을 다시 a에 저장합니다[cite: 43].
+    printf("a=%i\n", a); 
 
     return 0;
 }
