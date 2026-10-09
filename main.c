@@ -1,18 +1,18 @@
 #include <stdio.h>
 
-// 공통 부분(별 10개 출력)을 따로 빼서 함수로 미리 정의해 둡니다.
-void print_star() {
-    int i;
-    for(i = 0; i < 10; i++) {
-        printf("*");
-    }
+void func(void) {
+    int x;
+    // %p는 변수가 실제로 저장된 메모리의 '주소'를 보여주는 기호입니다.
+    printf("func x is at %p\n", &x);
 }
 
 int main(void) {
-    // 위에서 만든 함수 이름을 적어주기만 하면, 그 안의 코드가 실행(호출)됩니다[cite: 42].
-    print_star();
-    print_star();
-    print_star();
+    int x;
+    printf("main x is at %p\n", &x);
+    
+    // 함수를 두 번 불러서 메모리 상태를 관찰합니다[cite: 43].
+    func();
+    func();
 
     return 0;
 }
